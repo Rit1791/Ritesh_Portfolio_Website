@@ -1,7 +1,7 @@
 import React from 'react'
 import { TypeAnimation } from "react-type-animation"
 import Tilt from "react-parallax-tilt"
-import profileImage from "../../assets/Profile2.jpg"
+import profileImage from "../../assets/Ritesh4.jpg"
 import {motion} from "framer-motion"
 
 function About() {
